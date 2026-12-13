@@ -1,0 +1,56 @@
+[
+  {
+    "pair": "0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc",
+    "block": 21604680,
+    "usdc_raw": 23099239472055,
+    "weth_raw": 7033371476682261931895,
+    "supply_raw": 161914783414068690,
+    "last_sync": 1736639999,
+    "source": "https://rpc.mevblocker.io"
+  },
+  {
+    "pair": "0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc",
+    "block": 21626161,
+    "usdc_raw": 22921872300131,
+    "weth_raw": 7098963652432889996586,
+    "supply_raw": 161881090246686159,
+    "last_sync": 1736899175,
+    "source": "https://rpc.mevblocker.io"
+  },
+  {
+    "pair": "0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc",
+    "block": 21647653,
+    "usdc_raw": 23810525727999,
+    "weth_raw": 6845933998145468165880,
+    "supply_raw": 161880678770106180,
+    "last_sync": 1737158399,
+    "source": "https://rpc.mevblocker.io"
+  },
+  {
+    "pair": "0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc",
+    "block": 21669146,
+    "usdc_raw": 23142305560364,
+    "weth_raw": 7071885438792687599363,
+    "supply_raw": 161859120200067094,
+    "last_sync": 1737417599,
+    "source": "https://rpc.mevblocker.io"
+  },
+  {
+    "pair": "0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc",
+    "block": 21690636,
+    "usdc_raw": 23291060745671,
+    "weth_raw": 6983359501329066450736,
+    "supply_raw": 161214400869800104,
+    "last_sync": 1737676751,
+    "source": "https://eth-pokt.nodies.app"
+  },
+  {
+    "pair": "0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc",
+    "block": 21712129,
+    "usdc_raw": 22937197519635,
+    "weth_raw": 7098919717084827085633,
+    "supply_raw": 161220149970049071,
+    "last_sync": 1737935963,
+    "source": "https://rpc.mevblocker.io"
+  }
+]

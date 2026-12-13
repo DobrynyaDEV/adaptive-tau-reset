@@ -1,0 +1,192 @@
+{
+  "daily": [
+    {
+      "date": "2025-01-01",
+      "swaps": 4209,
+      "transactions": 4118,
+      "candidate_cycles": 23,
+      "cycle_transactions": 22
+    },
+    {
+      "date": "2025-01-02",
+      "swaps": 4683,
+      "transactions": 4526,
+      "candidate_cycles": 17,
+      "cycle_transactions": 15
+    },
+    {
+      "date": "2025-01-03",
+      "swaps": 5418,
+      "transactions": 5263,
+      "candidate_cycles": 41,
+      "cycle_transactions": 41
+    },
+    {
+      "date": "2025-01-04",
+      "swaps": 4209,
+      "transactions": 4047,
+      "candidate_cycles": 17,
+      "cycle_transactions": 17
+    },
+    {
+      "date": "2025-01-05",
+      "swaps": 3952,
+      "transactions": 3844,
+      "candidate_cycles": 12,
+      "cycle_transactions": 12
+    },
+    {
+      "date": "2025-01-06",
+      "swaps": 5050,
+      "transactions": 4912,
+      "candidate_cycles": 21,
+      "cycle_transactions": 21
+    },
+    {
+      "date": "2025-01-07",
+      "swaps": 5681,
+      "transactions": 5526,
+      "candidate_cycles": 28,
+      "cycle_transactions": 22
+    },
+    {
+      "date": "2025-01-08",
+      "swaps": 6285,
+      "transactions": 6135,
+      "candidate_cycles": 38,
+      "cycle_transactions": 36
+    },
+    {
+      "date": "2025-01-09",
+      "swaps": 6926,
+      "transactions": 6764,
+      "candidate_cycles": 59,
+      "cycle_transactions": 59
+    },
+    {
+      "date": "2025-01-10",
+      "swaps": 5620,
+      "transactions": 5487,
+      "candidate_cycles": 49,
+      "cycle_transactions": 49
+    },
+    {
+      "date": "2025-01-11",
+      "swaps": 4174,
+      "transactions": 4083,
+      "candidate_cycles": 28,
+      "cycle_transactions": 27
+    },
+    {
+      "date": "2025-01-12",
+      "swaps": 3972,
+      "transactions": 3896,
+      "candidate_cycles": 19,
+      "cycle_transactions": 19
+    },
+    {
+      "date": "2025-01-13",
+      "swaps": 8253,
+      "transactions": 8046,
+      "candidate_cycles": 79,
+      "cycle_transactions": 77
+    },
+    {
+      "date": "2025-01-14",
+      "swaps": 5034,
+      "transactions": 4879,
+      "candidate_cycles": 18,
+      "cycle_transactions": 18
+    },
+    {
+      "date": "2025-01-15",
+      "swaps": 5505,
+      "transactions": 5348,
+      "candidate_cycles": 40,
+      "cycle_transactions": 40
+    },
+    {
+      "date": "2025-01-16",
+      "swaps": 5403,
+      "transactions": 5222,
+      "candidate_cycles": 12,
+      "cycle_transactions": 12
+    },
+    {
+      "date": "2025-01-17",
+      "swaps": 5588,
+      "transactions": 5423,
+      "candidate_cycles": 26,
+      "cycle_transactions": 26
+    },
+    {
+      "date": "2025-01-18",
+      "swaps": 7292,
+      "transactions": 7117,
+      "candidate_cycles": 20,
+      "cycle_transactions": 20
+    },
+    {
+      "date": "2025-01-19",
+      "swaps": 8142,
+      "transactions": 7960,
+      "candidate_cycles": 51,
+      "cycle_transactions": 46
+    },
+    {
+      "date": "2025-01-20",
+      "swaps": 7911,
+      "transactions": 7699,
+      "candidate_cycles": 52,
+      "cycle_transactions": 49
+    },
+    {
+      "date": "2025-01-21",
+      "swaps": 7444,
+      "transactions": 7299,
+      "candidate_cycles": 23,
+      "cycle_transactions": 23
+    },
+    {
+      "date": "2025-01-22",
+      "swaps": 6139,
+      "transactions": 6016,
+      "candidate_cycles": 14,
+      "cycle_transactions": 14
+    },
+    {
+      "date": "2025-01-23",
+      "swaps": 7643,
+      "transactions": 7496,
+      "candidate_cycles": 39,
+      "cycle_transactions": 39
+    },
+    {
+      "date": "2025-01-24",
+      "swaps": 6342,
+      "transactions": 6177,
+      "candidate_cycles": 24,
+      "cycle_transactions": 23
+    },
+    {
+      "date": "2025-01-25",
+      "swaps": 4624,
+      "transactions": 4557,
+      "candidate_cycles": 23,
+      "cycle_transactions": 23
+    },
+    {
+      "date": "2025-01-26",
+      "swaps": 5155,
+      "transactions": 5030,
+      "candidate_cycles": 44,
+      "cycle_transactions": 41
+    }
+  ],
+  "complete_contiguous_days": 26,
+  "swap_count": 150654,
+  "transaction_count": 146870,
+  "cycle_count": 817,
+  "cycle_transactions": 791,
+  "validation": "Raw checksums/block continuity checked by load_period; receipts and route recomputation by period_features."
+}

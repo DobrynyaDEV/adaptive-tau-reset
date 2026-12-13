@@ -1,0 +1,4 @@
+fractal-defi @ git+https://github.com/Logarithm-Labs/fractal-defi.git@5a2812054f9fba669c6c829f9d8b4b9ed7cc0586
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.9.1
